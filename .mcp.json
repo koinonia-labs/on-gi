@@ -6,7 +6,19 @@
       "args": [
         "@playwright/mcp@latest"
       ],
-      "env": {}
+      "env": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin"
+      }
+    },
+    "chrome": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@anthropic-ai/chrome-mcp@latest"
+      ],
+      "env": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin"
+      }
     },
     "supabase": {
       "type": "http",
