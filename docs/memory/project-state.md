@@ -34,7 +34,8 @@
 
 | 항목 | 내용 |
 |---|---|
-| 호스팅 | Vercel — `main` 푸시 시 자동 배포 (on-gi-five.vercel.app) |
+| 저장소 | GitHub `koinonia-labs/on-gi` (공개, 2026-12-21 개인 계정에서 조직으로 옮김. 옛 주소는 GitHub가 넘겨줌). Vercel Hobby는 조직의 *비공개* 저장소를 배포하지 못하므로 공개를 유지한다 |
+| 호스팅 | Vercel — `main` 푸시 시 자동 배포 (on-gi-five.vercel.app). 커밋 작성자가 Vercel 계정 주인이어야 배포된다 (Hobby) |
 | DB/인증 | Supabase 프로젝트 "Ongi" (도쿄 리전) |
 | 지도 | Mapbox (`NEXT_PUBLIC_MAPBOX_TOKEN`) |
 | CLI | `npx -y supabase@2.122.0` 고정 ([0012](../decisions/0012-pin-supabase-cli.md)) |
