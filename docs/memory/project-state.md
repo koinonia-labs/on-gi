@@ -65,6 +65,9 @@
 - Playwright는 페이지를 떠난 뒤의 `keepalive` 요청을 잡지 못한다 → 페이지 안에서 `fetch`를 감싸 확인
 - 운영 빌드에는 Agentation이 들어가지 않는다 (PolyForm Shield, 빌드 시점 `NODE_ENV`로 제외)
 - 기도 완료 모달의 `onClose`는 `useCallback`으로 고정해야 한다 (아니면 리렌더마다 자동 닫힘 타이머가 재시작)
+- 공개 저장소라 커밋 작성자 메일도 공개된다 → 새 컴퓨터에서는 먼저 `git config --local user.email`을 GitHub의 비공개(noreply) 주소로 정한다. 정하지 않으면 컴퓨터 계정 이름이 커밋에 남는다
+- 2026-12-23에 과거 커밋 기록을 다시 썼다 (작성자 메일을 noreply로, 옛 로그·스크린샷·다른 컴퓨터 경로 제거). 그 전의 커밋 번호는 모두 바뀌었고, 그 전에 받은 사본은 새로 받아야 한다
+- 이 컴퓨터에만 해당하는 에이전트 지침은 `CLAUDE.local.md`(git 제외)에 적는다. `.omc/`, `.playwright-mcp/`, `.claude/settings.local.json`도 git 제외
 
 ## 백로그
 
