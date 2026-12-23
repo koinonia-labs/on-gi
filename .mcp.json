@@ -5,20 +5,14 @@
       "command": "npx",
       "args": [
         "@playwright/mcp@latest"
-      ],
-      "env": {
-        "PATH": "/usr/local/bin:/usr/bin:/bin"
-      }
+      ]
     },
     "chrome": {
       "type": "stdio",
       "command": "npx",
       "args": [
         "@anthropic-ai/chrome-mcp@latest"
-      ],
-      "env": {
-        "PATH": "/usr/local/bin:/usr/bin:/bin"
-      }
+      ]
     },
     "supabase": {
       "type": "http",

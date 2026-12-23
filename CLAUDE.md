@@ -69,6 +69,7 @@ docs/                       # app-config 운영 가이드, decisions(ADR), memor
 | `church_warmth` | 이웃 교회가 받은 온기. 트리거가 계산, 클라이언트 접근 불가 |
 | `nation_prayers` | 누가 어느 나라를 위해 기도했는지 (사용자·나라·날짜당 1행). 나라 빛 집계용, 클라이언트 접근 불가 ([0022](docs/decisions/0022-nation-prayer.md)) |
 | `nation_prayer_topics` · `nation_prayer_reports` | 나라를 위한 열린 기도 제목과 신고. RPC로만, 쓴 사람 이름은 내보내지 않음 |
+| `nation_shapes` | 나라 경계 폴리곤. 박해 지역 위치 숨김 판정용, 클라이언트 접근 불가 ([0028](docs/decisions/0028-hidden-locations.md)) |
 | `app_config` | 무배포 튜닝 값 — [docs/app-config.md](docs/app-config.md) |
 
 모든 테이블에 RLS 필수. 다른 교회의 누적 시간·성도 수는 클라이언트로 내보내지 않는다 ([0010](docs/decisions/0010-no-competition-neighbor-warmth.md)).
