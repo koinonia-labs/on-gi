@@ -53,3 +53,7 @@ public/sw.js
 
 # 이 컴퓨터 전용 에이전트 지침
 CLAUDE.local.md
+
+# 에이전트 도구가 이 컴퓨터에 남기는 상태·설정
+.omc/
+.claude/settings.local.json
